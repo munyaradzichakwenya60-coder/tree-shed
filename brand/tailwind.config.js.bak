@@ -1,0 +1,72 @@
+/** @type {import('tailwindcss').Config} */
+
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    container: {
+      center: true,
+      padding: "1rem",
+      screens: {
+        "2xl": "1280px",
+      },
+    },
+    extend: {
+      colors: {
+        navy: {
+          DEFAULT: "#1E3A5F",
+          50: "#E8EEF6",
+          100: "#C6D3E6",
+          200: "#8AA6C9",
+          300: "#5B7EAA",
+          400: "#36567F",
+          500: "#1E3A5F",
+          600: "#172E4B",
+          700: "#112338",
+          800: "#0B1826",
+          900: "#060E15",
+        },
+        teal: {
+          DEFAULT: "#48A1B8",
+          50: "#E7F4F7",
+          100: "#C9E4EB",
+          200: "#90C8D6",
+          300: "#64B1C4",
+          400: "#48A1B8",
+          500: "#3A879B",
+          600: "#2E6C7C",
+          700: "#22515D",
+          800: "#17363F",
+          900: "#0B1B20",
+        },
+        gold: {
+          DEFAULT: "#C9A96E",
+          50: "#F6EFE3",
+          100: "#ECDCC0",
+          200: "#DEBE8A",
+          300: "#D3A76E",
+          400: "#C9A96E",
+          500: "#B08E54",
+          600: "#8B7041",
+          700: "#665331",
+          800: "#41361F",
+          900: "#201B0F",
+        },
+        cream: "#F8F6F1",
+        charcoal: "#2C2C2C",
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['"Lato"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+      boxShadow: {
+        'booking': '0 25px 60px -15px rgba(30, 58, 95, 0.55)',
+        'photo': '0 30px 60px -20px rgba(0, 0, 0, 0.35)',
+      },
+      letterSpacing: {
+        'widest-xl': '0.25em',
+      },
+    },
+  },
+  plugins: [],
+};

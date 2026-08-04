@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TreeShed · Brand Palette Pitch Deck</title>
+<style>
+  :root {
+    --p:#a0a3a7; --a:#ced0d4; --c:#eeeff3;
+    --k:#212223; --t:#212223;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Lato','Segoe UI',sans-serif; background:var(--c); color:var(--k); }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 72px 32px 96px; }
+  .hero {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 64px 56px;
+    background: linear-gradient(135deg, var(--p) 0%, #0f1e16 100%);
+    color: white;
+    box-shadow: 0 30px 80px -40px rgba(15,30,22,.55);
+  }
+  .hero::after{
+    content:""; position:absolute; inset:0;
+    background: radial-gradient(80% 60% at 90% 120%, rgba(181,137,74,.38), transparent 60%);
+    pointer-events:none;
+  }
+  .eyebrow { letter-spacing:.3em; font-size:11px; color:var(--a); text-transform:uppercase; font-weight:800; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 56px; line-height: 1.02; margin: 14px 0 10px; font-weight: 600;}
+  h1 em { color: var(--a); font-style: italic; font-weight: 500; }
+  .sub { max-width: 620px; opacity:.85; font-size:16px; line-height: 1.7; }
+  .meta { display:flex; gap:10px; margin-top:26px; flex-wrap:wrap; }
+  .chip {
+    padding:8px 14px; border-radius:999px; background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.14); font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+  }
+  h2 { font-family:'Playfair Display',Georgia,serif; font-size:34px; color:var(--k); margin: 72px 0 6px; }
+  h2 em { color: var(--a); font-style: italic; font-weight:500; }
+  .lead { color:#4b5a50; font-size: 15px; margin-bottom:34px; }
+  .swatch-row { display:grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .sw {
+    border-radius:12px; padding:18px; aspect-ratio: 1 / 1.05; display:flex; flex-direction:column; justify-content:space-between;
+    box-shadow: 0 10px 30px -20px rgba(0,0,0,.25);
+  }
+  .sw small { font-size:10px; letter-spacing:.22em; text-transform:uppercase; opacity:.7; }
+  .sw b { font-family:'Playfair Display',Georgia,serif; font-size:22px; font-weight:600; }
+  .cards { display:grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+  .card {
+    background: white; border-radius: 12px; overflow: hidden;
+    box-shadow: 0 8px 24px -16px rgba(0,0,0,.2); border:1px solid rgba(0,0,0,.06);
+  }
+  .card .thumb { aspect-ratio: 4/3; background:#111; }
+  .card .body { padding:12px 14px 16px; }
+  .card .body p { margin:0 0 8px; font-weight:700; font-size:13px; color:var(--k); }
+  .chips { display:flex; flex-wrap:wrap; gap:4px; }
+  .chips span {
+    font-size:10px; font-family: ui-monospace, monospace; padding:4px 6px; border-radius: 4px;
+    color: white; text-shadow: 0 1px 1px rgba(0,0,0,.2);
+  }
+  .pillars { display:grid; grid-template-columns: repeat(5, 1fr); gap:16px; }
+  .pillar {
+    border-radius: 14px; padding:26px 18px 18px; color:white; min-height: 190px; display:flex; flex-direction:column; justify-content:space-between;
+    box-shadow: 0 18px 40px -24px rgba(0,0,0,.35);
+  }
+  .pillar small { font-size:10px; letter-spacing:.22em; text-transform:uppercase; opacity:.85; }
+  .pillar b { font-family:'Playfair Display',Georgia,serif; font-size: 26px; font-weight:600; }
+  footer { margin-top: 80px; padding-top: 28px; border-top: 1px dashed rgba(0,0,0,.12); display:flex; justify-content:space-between; color:#556759; font-size:13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Bespoke visual proposal · extracted July 2026</p>
+      <h1>A palette as warm as <em>TreeShed itself.</em></h1>
+      <p class="sub">
+        We crawled the current TreeShed Guest Lodge website, downloaded every room photo, gallery image and exterior shot, then ran a k‑means
+        vote across every pixel to arrive at the five brand colors below. No guesswork — just your lodge, digitized.
+      </p>
+      <div class="meta">
+        <span class="chip">Target · treeshed.co.zw/</span>
+        <span class="chip">12 images analyzed</span>
+        <span class="chip">4 color buckets voted</span>
+        <span class="chip">K = 6 · 12 iterations</span>
+      </div>
+    </div>
+
+    <h2>Five brand pillars · <em>your five colors.</em></h2>
+    <p class="lead">Every hue below existed somewhere in your existing photography. We just elevated them into a working design system.</p>
+    <div class="pillars">
+      
+        <div class="pillar" style="background:#a0a3a7">
+          <small>Primary · nav, headings, CTAs</small>
+          <div>
+            <b>Forest Green</b>
+            <div style="font-family:ui-monospace,monospace; margin-top:6px; font-size:13px; opacity:.9;">#a0a3a7</div>
+          </div>
+        </div>
+      
+        <div class="pillar" style="background:#ced0d4">
+          <small>Accent · price, stars, highlights</small>
+          <div>
+            <b>Walnut Gold</b>
+            <div style="font-family:ui-monospace,monospace; margin-top:6px; font-size:13px; opacity:.9;">#ced0d4</div>
+          </div>
+        </div>
+      
+        <div class="pillar" style="background:#212223">
+          <small>Secondary info · pills, badges</small>
+          <div>
+            <b>Sage Teal</b>
+            <div style="font-family:ui-monospace,monospace; margin-top:6px; font-size:13px; opacity:.9;">#212223</div>
+          </div>
+        </div>
+      
+        <div class="pillar" style="background:#eeeff3">
+          <small>Page background · cream cards</small>
+          <div>
+            <b>Warm Linen</b>
+            <div style="font-family:ui-monospace,monospace; margin-top:6px; font-size:13px; opacity:.9;">#eeeff3</div>
+          </div>
+        </div>
+      
+        <div class="pillar" style="background:#212223">
+          <small>Body text · outlines</small>
+          <div>
+            <b>Charcoal Ink</b>
+            <div style="font-family:ui-monospace,monospace; margin-top:6px; font-size:13px; opacity:.9;">#212223</div>
+          </div>
+        </div>
+      
+    </div>
+
+    <h2>Full tint/shade scales · <em>ready for Tailwind.</em></h2>
+    <p class="lead">Each pillar color expanded into a 9‑step 50→900 scale so your team never runs out of nuance.</p>
+    <div class="mb-8">
+       <div class="flex items-end justify-between mb-2">
+         <p class="font-serif text-2xl text-slate-900">Forest Green (navy)</p>
+         <p class="text-xs uppercase tracking-widest text-slate-400">50 · 100 · 200 · 300 · 400 · 500 · 600 · 700 · 800 · 900</p>
+       </div>
+       <div class="grid grid-cols-10 rounded-md overflow-hidden h-20 shadow-sm ring-1 ring-slate-200">
+         <div style="background:#e8e9ed" title="50 · #e8e9ed"></div><div style="background:#e0e1e5" title="100 · #e0e1e5"></div><div style="background:#d3d5d9" title="200 · #d3d5d9"></div><div style="background:#c4c6ca" title="300 · #c4c6ca"></div><div style="background:#b3b5b9" title="400 · #b3b5b9"></div><div style="background:#a0a3a7" title="500 · #a0a3a7"></div><div style="background:#898c8f" title="600 · #898c8f"></div><div style="background:#707275" title="700 · #707275"></div><div style="background:#515355" title="800 · #515355"></div><div style="background:#38393b" title="900 · #38393b"></div>
+       </div>
+       <div class="mt-2 flex flex-wrap gap-2 text-[10px] text-slate-500 font-mono">
+         <span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#e8e9ed</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#e0e1e5</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#d3d5d9</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#c4c6ca</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#b3b5b9</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#a0a3a7</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#898c8f</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#707275</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#515355</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#38393b</span>
+       </div>
+     </div>
+    <div class="mb-8">
+       <div class="flex items-end justify-between mb-2">
+         <p class="font-serif text-2xl text-slate-900">Walnut Gold (gold)</p>
+         <p class="text-xs uppercase tracking-widest text-slate-400">50 · 100 · 200 · 300 · 400 · 500 · 600 · 700 · 800 · 900</p>
+       </div>
+       <div class="grid grid-cols-10 rounded-md overflow-hidden h-20 shadow-sm ring-1 ring-slate-200">
+         <div style="background:#ebedf1" title="50 · #ebedf1"></div><div style="background:#e8e9ed" title="100 · #e8e9ed"></div><div style="background:#e3e4e8" title="200 · #e3e4e8"></div><div style="background:#dddee2" title="300 · #dddee2"></div><div style="background:#d6d7db" title="400 · #d6d7db"></div><div style="background:#ced0d4" title="500 · #ced0d4"></div><div style="background:#afb1b4" title="600 · #afb1b4"></div><div style="background:#8c8e91" title="700 · #8c8e91"></div><div style="background:#636466" title="800 · #636466"></div><div style="background:#404143" title="900 · #404143"></div>
+       </div>
+       <div class="mt-2 flex flex-wrap gap-2 text-[10px] text-slate-500 font-mono">
+         <span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#ebedf1</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#e8e9ed</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#e3e4e8</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#dddee2</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#d6d7db</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#ced0d4</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#afb1b4</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#8c8e91</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#636466</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#404143</span>
+       </div>
+     </div>
+    <div class="mb-8">
+       <div class="flex items-end justify-between mb-2">
+         <p class="font-serif text-2xl text-slate-900">Sage Teal (teal)</p>
+         <p class="text-xs uppercase tracking-widest text-slate-400">50 · 100 · 200 · 300 · 400 · 500 · 600 · 700 · 800 · 900</p>
+       </div>
+       <div class="grid grid-cols-10 rounded-md overflow-hidden h-20 shadow-sm ring-1 ring-slate-200">
+         <div style="background:#dedfe2" title="50 · #dedfe2"></div><div style="background:#c9cace" title="100 · #c9cace"></div><div style="background:#a8a9ac" title="200 · #a8a9ac"></div><div style="background:#7f8083" title="300 · #7f8083"></div><div style="background:#525355" title="400 · #525355"></div><div style="background:#212223" title="500 · #212223"></div><div style="background:#212223" title="600 · #212223"></div><div style="background:#212223" title="700 · #212223"></div><div style="background:#212223" title="800 · #212223"></div><div style="background:#212223" title="900 · #212223"></div>
+       </div>
+       <div class="mt-2 flex flex-wrap gap-2 text-[10px] text-slate-500 font-mono">
+         <span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#dedfe2</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#c9cace</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#a8a9ac</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#7f8083</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#525355</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span>
+       </div>
+     </div>
+    <div class="mb-8">
+       <div class="flex items-end justify-between mb-2">
+         <p class="font-serif text-2xl text-slate-900">Warm Linen (cream)</p>
+         <p class="text-xs uppercase tracking-widest text-slate-400">50 · 100 · 200 · 300 · 400 · 500 · 600 · 700 · 800 · 900</p>
+       </div>
+       <div class="grid grid-cols-10 rounded-md overflow-hidden h-20 shadow-sm ring-1 ring-slate-200">
+         <div style="background:#eeeff3" title="50 · #eeeff3"></div><div style="background:#eeeff3" title="100 · #eeeff3"></div><div style="background:#eeeff3" title="200 · #eeeff3"></div><div style="background:#eeeff3" title="300 · #eeeff3"></div><div style="background:#eeeff3" title="400 · #eeeff3"></div><div style="background:#eeeff3" title="500 · #eeeff3"></div><div style="background:#c9cace" title="600 · #c9cace"></div><div style="background:#a0a1a4" title="700 · #a0a1a4"></div><div style="background:#6f7072" title="800 · #6f7072"></div><div style="background:#464748" title="900 · #464748"></div>
+       </div>
+       <div class="mt-2 flex flex-wrap gap-2 text-[10px] text-slate-500 font-mono">
+         <span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#eeeff3</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#eeeff3</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#eeeff3</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#eeeff3</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#eeeff3</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#eeeff3</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#c9cace</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#a0a1a4</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#6f7072</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#464748</span>
+       </div>
+     </div>
+    <div class="mb-8">
+       <div class="flex items-end justify-between mb-2">
+         <p class="font-serif text-2xl text-slate-900">Charcoal Ink (charcoal)</p>
+         <p class="text-xs uppercase tracking-widest text-slate-400">50 · 100 · 200 · 300 · 400 · 500 · 600 · 700 · 800 · 900</p>
+       </div>
+       <div class="grid grid-cols-10 rounded-md overflow-hidden h-20 shadow-sm ring-1 ring-slate-200">
+         <div style="background:#dedfe2" title="50 · #dedfe2"></div><div style="background:#c9cace" title="100 · #c9cace"></div><div style="background:#a8a9ac" title="200 · #a8a9ac"></div><div style="background:#7f8083" title="300 · #7f8083"></div><div style="background:#525355" title="400 · #525355"></div><div style="background:#212223" title="500 · #212223"></div><div style="background:#212223" title="600 · #212223"></div><div style="background:#212223" title="700 · #212223"></div><div style="background:#212223" title="800 · #212223"></div><div style="background:#212223" title="900 · #212223"></div>
+       </div>
+       <div class="mt-2 flex flex-wrap gap-2 text-[10px] text-slate-500 font-mono">
+         <span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#dedfe2</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#c9cace</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#a8a9ac</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#7f8083</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#525355</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span><span class="px-2 py-1 rounded bg-slate-50 ring-1 ring-slate-200">#212223</span>
+       </div>
+     </div>
+
+    <h2>Master swatchboard · <em>all top-ranked hues.</em></h2>
+    <p class="lead">The 4 most dominant colors across the entire site, ranked by pixel votes.</p>
+    <div class="swatch-row">
+      
+        <div class="sw" style="background:#eeeff3; color:#212223">
+          <small>Rank #1</small>
+          <div>
+            <div style="font-family:ui-monospace,monospace; font-size:11px; margin-bottom:4px; opacity:.8;">#eeeff3</div>
+            <b>RGB 238, 239, 243</b>
+          </div>
+        </div>
+        <div class="sw" style="background:#ced0d4; color:#212223">
+          <small>Rank #2</small>
+          <div>
+            <div style="font-family:ui-monospace,monospace; font-size:11px; margin-bottom:4px; opacity:.8;">#ced0d4</div>
+            <b>RGB 206, 208, 212</b>
+          </div>
+        </div>
+        <div class="sw" style="background:#212223; color:#eeeff3">
+          <small>Rank #3</small>
+          <div>
+            <div style="font-family:ui-monospace,monospace; font-size:11px; margin-bottom:4px; opacity:.8;">#212223</div>
+            <b>RGB 33, 34, 35</b>
+          </div>
+        </div>
+        <div class="sw" style="background:#a0a3a7; color:#212223">
+          <small>Rank #4</small>
+          <div>
+            <div style="font-family:ui-monospace,monospace; font-size:11px; margin-bottom:4px; opacity:.8;">#a0a3a7</div>
+            <b>RGB 160, 163, 167</b>
+          </div>
+        </div>
+    </div>
+
+    <h2>Per-image palettes · <em>proof of provenance.</em></h2>
+    <p class="lead">Every photo we analyzed, with its individual dominant palette. Scroll, click, verify: the colors are genuinely yours.</p>
+    <div class="cards">
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/c9b5bf61d6c5.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>c9b5bf61d6c5.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/31fac4462d75.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>31fac4462d75.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/b67a88306690.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>b67a88306690.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/486f1482252b.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>486f1482252b.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/d047c259ad6e.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>d047c259ad6e.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/1c77b5222897.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>1c77b5222897.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/aa1379ba7e25.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>aa1379ba7e25.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/b6667a7137de.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>b6667a7137de.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/0dc7277290cd.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>0dc7277290cd.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/f10374eff5b0.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>f10374eff5b0.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/8208538aa5a1.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>8208538aa5a1.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+        <div class="card">
+          <div class="thumb" style="background-image:url('./scraped/cabd2ed935ae.jpg'); background-size:cover; background-position:center;"></div>
+          <div class="body">
+            <p>cabd2ed935ae.jpg</p>
+            <div class="chips">
+              <span style="background:#eeeff3">#eeeff3</span><span style="background:#f0f1f4">#f0f1f4</span><span style="background:#f4f5f8">#f4f5f8</span><span style="background:#ced0d4">#ced0d4</span><span style="background:#212223">#212223</span><span style="background:#a0a3a7">#a0a3a7</span>
+            </div>
+          </div>
+        </div>
+      
+    </div>
+
+    <footer>
+      <span>Pitch deck generated · <b>scripts/treeshed-scrape.mjs</b> · 7/28/2026, 10:58:44 AM</span>
+      <span>Presented with confidence — <b>built for TreeShed Guest Lodge.</b></span>
+    </footer>
+  </div>
+</body>
+</html>

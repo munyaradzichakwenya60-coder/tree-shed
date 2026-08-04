@@ -1,0 +1,53 @@
+export const ROUTES = {
+  home: '/',
+  booking: '/booking',
+  rooms: '/rooms',
+  about: '/about',
+  dining: '/dining',
+  conferenceFacilities: '/conference-facilities',
+  spa: '/spa',
+  experiences: '/experiences',
+  weddings: '/weddings',
+  news: '/news',
+  newsLatest: '/news/latest',
+  newsTravel: '/news/travel',
+  newsFood: '/news/food',
+  gallery: '/gallery',
+  contact: '/contact',
+  policies: '/policies',
+  faq: '/faq',
+  careers: '/careers',
+  blocks: '/blocks',
+  pages: '/pages',
+} as const;
+
+export const NAV_DROPDOWNS = {
+  rooms: [
+    { label: 'All Rooms & Suites', href: ROUTES.rooms },
+    { label: 'Deluxe Executive Room', href: ROUTES.rooms + '#executive' },
+    { label: 'Deluxe Double / Twin Room', href: ROUTES.rooms + '#double' },
+    { label: 'Standard Ensuite Room', href: ROUTES.rooms + '#ensuite' },
+    { label: 'Standard Economy Room', href: ROUTES.rooms + '#economy' },
+  ],
+  news: [
+    { label: 'Journal & Stories', href: ROUTES.news },
+    { label: 'Events Calendar', href: ROUTES.news + '#events' },
+    { label: 'Lodge Updates', href: ROUTES.news + '#updates' },
+  ],
+  pages: [
+    { label: 'About TreeShed', href: ROUTES.about },
+    { label: 'Restaurant & Dining', href: ROUTES.dining },
+    { label: 'Conference Facilities', href: ROUTES.conferenceFacilities },
+    { label: 'Weddings & Private Events', href: ROUTES.weddings },
+    { label: 'Garden Pool & Wellness', href: ROUTES.spa },
+    { label: 'Experiences', href: ROUTES.experiences },
+    { label: 'Guest FAQ', href: ROUTES.faq },
+    { label: 'Careers', href: ROUTES.careers },
+  ],
+  blocks: [
+    { label: 'Gallery', href: ROUTES.gallery },
+    { label: 'Dining & Bars', href: ROUTES.dining },
+    { label: 'Policies', href: ROUTES.policies },
+    { label: 'Contact', href: ROUTES.contact },
+  ],
+} as const;

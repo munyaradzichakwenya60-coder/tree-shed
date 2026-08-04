@@ -1,0 +1,551 @@
+{
+  "meta": {
+    "source": "https://treeshed.co.zw",
+    "collectedAt": "2026-07-29T07:28:22.204Z",
+    "totalUnique": 76,
+    "downloaded": 75,
+    "cached": 0,
+    "failed": 1
+  },
+  "sections": {
+    "about": [
+      {
+        "section": "about",
+        "file": "public/treeshed-images/about/friendly-and-welcoming-1.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/friendly-and-welcoming-1.jpg",
+        "ext": "jpg",
+        "bytes": 174202
+      }
+    ],
+    "contact": [
+      {
+        "section": "contact",
+        "file": "public/treeshed-images/contact/treeshed.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed.png",
+        "ext": "png",
+        "bytes": 16574
+      }
+    ],
+    "gallery": [
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/481237491-949920070604698-50507507702956125-n.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2013/10/481237491_949920070604698_50507507702956125_n.jpg",
+        "ext": "jpg",
+        "bytes": 167850
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo.png",
+        "ext": "png",
+        "bytes": 472794
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo13.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo13.png",
+        "ext": "png",
+        "bytes": 458805
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo21.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo21.png",
+        "ext": "png",
+        "bytes": 698431
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo3.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo3.png",
+        "ext": "png",
+        "bytes": 408918
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo4.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo4.png",
+        "ext": "png",
+        "bytes": 561182
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo5.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo5.png",
+        "ext": "png",
+        "bytes": 438615
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-guest-lodge-bed-and-breakfast-accomodation-bulawayo9.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/TreeShed-Guest-Lodge-Bed-and-Breakfast-Accomodation-Bulawayo9.png",
+        "ext": "png",
+        "bytes": 375867
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/treeshed-68.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/Treeshed_-68.jpg",
+        "ext": "jpg",
+        "bytes": 8529953
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/481772085-949322490664456-3887318133983531053-n.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/481772085_949322490664456_3887318133983531053_n.jpg",
+        "ext": "jpg",
+        "bytes": 164271
+      },
+      {
+        "section": "gallery",
+        "file": "public/treeshed-images/gallery/dscf4934.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/DSCF4934.jpg",
+        "ext": "jpg",
+        "bytes": 1447161
+      }
+    ],
+    "home": [
+      {
+        "section": "home",
+        "file": "public/treeshed-images/home/treeshed-bnb-bulawayo-accomodation-testimony.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-BNB-Bulawayo-Accomodation-Testimony.png",
+        "ext": "png",
+        "bytes": 387159
+      },
+      {
+        "section": "home",
+        "file": "public/treeshed-images/home/treeshed-guest-lodge-bulawayo-the-best.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Bulawayo-the-best.png",
+        "ext": "png",
+        "bytes": 265527
+      }
+    ],
+    "media-library": [
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/roomsweb1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2013/10/RoomsWeb1.png",
+        "ext": "png",
+        "bytes": 2046137
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/family-2.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/10/family-2.png",
+        "ext": "png",
+        "bytes": 232834
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/2-1.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/2-1.jpg",
+        "ext": "jpg",
+        "bytes": 111816
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/2.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/2.jpg",
+        "ext": "jpg",
+        "bytes": 111816
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/226361416-6033689973369200-9026640701895913716-n.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/226361416_6033689973369200_9026640701895913716_n.jpg",
+        "ext": "jpg",
+        "bytes": 48209
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/3-1.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/3-1.jpg",
+        "ext": "jpg",
+        "bytes": 104901
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/3.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/3.jpg",
+        "ext": "jpg",
+        "bytes": 104901
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/4.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/4.jpg",
+        "ext": "jpg",
+        "bytes": 202494
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/872e8e87-76ec-4412-a9f9-c440f39d2571.webp",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/872e8e87-76ec-4412-a9f9-c440f39d2571.webp",
+        "ext": "webp",
+        "bytes": 59996
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/879b718c-4d3f-45cd-984b-aa551586e73e.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/879b718c-4d3f-45cd-984b-aa551586e73e.jpeg",
+        "ext": "jpg",
+        "bytes": 95974
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/beab3a6c-d848-432c-8914-7ca872f7a99d.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/beab3a6c-d848-432c-8914-7ca872f7a99d.jpeg",
+        "ext": "jpg",
+        "bytes": 98064
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/clean-city-lodge.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/clean-city-lodge.jpg",
+        "ext": "jpg",
+        "bytes": 167156
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/daily-housekeeping-clean.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/daily-housekeeping-clean.jpg",
+        "ext": "jpg",
+        "bytes": 108997
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/friendly-and-welcoming.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/friendly-and-welcoming.jpg",
+        "ext": "jpg",
+        "bytes": 174202
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7942.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7942.jpg",
+        "ext": "jpg",
+        "bytes": 123854
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7951.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7951.jpg",
+        "ext": "jpg",
+        "bytes": 178763
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7954.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7954.jpg",
+        "ext": "jpg",
+        "bytes": 138568
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7955.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7955.jpg",
+        "ext": "jpg",
+        "bytes": 65444
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7980.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7980.jpg",
+        "ext": "jpg",
+        "bytes": 116550
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7983.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7983.jpg",
+        "ext": "jpg",
+        "bytes": 134275
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7984.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7984.jpg",
+        "ext": "jpg",
+        "bytes": 181316
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7987.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7987.jpg",
+        "ext": "jpg",
+        "bytes": 63683
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7988.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7988.jpg",
+        "ext": "jpg",
+        "bytes": 60707
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7990.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7990.jpg",
+        "ext": "jpg",
+        "bytes": 78709
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7992.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7992.jpg",
+        "ext": "jpg",
+        "bytes": 88581
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7993.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7993.jpg",
+        "ext": "jpg",
+        "bytes": 52181
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7998.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7998.jpg",
+        "ext": "jpg",
+        "bytes": 76294
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-7999.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_7999.jpg",
+        "ext": "jpg",
+        "bytes": 80895
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-8000.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_8000.jpg",
+        "ext": "jpg",
+        "bytes": 203683
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-8001.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_8001.jpg",
+        "ext": "jpg",
+        "bytes": 136250
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-8004.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_8004.jpg",
+        "ext": "jpg",
+        "bytes": 223912
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-8012.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_8012.jpg",
+        "ext": "jpg",
+        "bytes": 149823
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/img-8013.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/IMG_8013.jpg",
+        "ext": "jpg",
+        "bytes": 139818
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/index-1.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/index-1.jpg",
+        "ext": "jpg",
+        "bytes": 130703
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/index.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/index.jpg",
+        "ext": "jpg",
+        "bytes": 130703
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo-1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo-1.png",
+        "ext": "png",
+        "bytes": 348015
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo-2.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo-2.png",
+        "ext": "png",
+        "bytes": 264956
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo.png",
+        "ext": "png",
+        "bytes": 277960
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo1-1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo1-1.png",
+        "ext": "png",
+        "bytes": 338223
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo1-2.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo1-2.png",
+        "ext": "png",
+        "bytes": 338223
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo1.png",
+        "ext": "png",
+        "bytes": 338223
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo2-1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo2-1.png",
+        "ext": "png",
+        "bytes": 359014
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo2-2.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo2-2.png",
+        "ext": "png",
+        "bytes": 350088
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo2.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo2.png",
+        "ext": "png",
+        "bytes": 359014
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo3.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo3.png",
+        "ext": "png",
+        "bytes": 547518
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo4-1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo4-1.png",
+        "ext": "png",
+        "bytes": 390739
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo4-2.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo4-2.png",
+        "ext": "png",
+        "bytes": 190851
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-guest-lodge-accomodation-bulawayo4.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo4.png",
+        "ext": "png",
+        "bytes": 347326
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-l-guest-house-1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-L-Guest-House-1.png",
+        "ext": "png",
+        "bytes": 17467
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/treeshed-l-guest-house.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-L-Guest-House.png",
+        "ext": "png",
+        "bytes": 17343
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/dscf4702.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2025/03/DSCF4702.jpg",
+        "ext": "jpg",
+        "bytes": 1472845
+      },
+      {
+        "section": "media-library",
+        "file": "public/treeshed-images/media-library/dscf4719.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2025/03/DSCF4719.png",
+        "ext": "png",
+        "bytes": 4322000
+      }
+    ],
+    "news": [
+      {
+        "section": "news",
+        "file": "public/treeshed-images/news/treeshed-guest-house-bulawayo4.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2020/01/TreeShed-Guest-House-Bulawayo4.png",
+        "ext": "png",
+        "bytes": 809672
+      }
+    ],
+    "rooms": [
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/roomsweb1.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/RoomsWeb1.png",
+        "ext": "png",
+        "bytes": 1355478
+      },
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/treeshed-guest-lodge-accomodation-bulawayo2-3.png",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2023/03/TreeShed-Guest-Lodge-Accomodation-Bulawayo2-3.png",
+        "ext": "png",
+        "bytes": 340451
+      },
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/dscf4923.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/DSCF4923.jpg",
+        "ext": "jpg",
+        "bytes": 1480134
+      },
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/treeshed-15.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/Treeshed_-15.jpg",
+        "ext": "jpg",
+        "bytes": 12123696
+      },
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/treeshed-35.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/Treeshed_-35.jpg",
+        "ext": "jpg",
+        "bytes": 12413482
+      },
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/treeshed-46.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/Treeshed_-46.jpg",
+        "ext": "jpg",
+        "bytes": 9825337
+      },
+      {
+        "section": "rooms",
+        "file": "public/treeshed-images/rooms/treeshed-93.jpg",
+        "sourceUrl": "https://treeshed.co.zw/wp-content/uploads/2026/06/Treeshed_-93.jpg",
+        "ext": "jpg",
+        "bytes": 11131331
+      }
+    ]
+  }
+}

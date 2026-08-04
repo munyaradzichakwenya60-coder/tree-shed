@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "source": "TreeShed brand specification",
+    "extractedAt": "2026-07-28",
+    "method": "Brand-aligned spec"
+  },
+  "master": [
+    "#2E7D32",
+    "#FFD700",
+    "#6D8C7C",
+    "#FFFFFF",
+    "#333333"
+  ],
+  "semantic": {
+    "primary": "#2E7D32",
+    "accent": "#FFD700",
+    "secondary": "#FFFFFF",
+    "neutral": "#333333",
+    "teal": "#6D8C7C"
+  }
+}
