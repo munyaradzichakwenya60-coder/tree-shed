@@ -69,12 +69,6 @@ export default function Navbar({ tone = 'white' }: { tone?: 'white' | 'navy' }) 
       {tone === 'white' && (
         <div className="absolute inset-0 -z-10 border-b border-white/10 bg-gradient-to-b from-black/55 via-black/35 to-transparent backdrop-blur-md" />
       )}
-      <div
-        className={cn(
-          'absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#FFD700]/60 via-[#FFD700]/30 to-[#FFD700]/60'
-        )}
-        aria-hidden
-      />
       <div className="container pt-6 pb-5">
         <div className="flex items-center justify-between gap-6">
           <CrestLogo tone={tone} />
