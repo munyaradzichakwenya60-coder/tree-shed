@@ -80,25 +80,25 @@ export default function DiningPage() {
                       alt={venue.name}
                       className="absolute inset-0 w-full h-full object-cover img-zoom"
                     />
-                    <span className="absolute top-4 left-4 px-3.5 py-1.5 bg-gold/95 text-white text-[10px] font-bold tracking-[0.22em] uppercase rounded-sm shadow-md">
+                    <span className="absolute top-4 left-4 px-3.5 py-1.5 bg-[#FFD700]/95 text-white text-[10px] font-bold tracking-[0.22em] uppercase rounded-sm shadow-md">
                       {venue.time}
                     </span>
                   </div>
                   <div className="md:col-span-3 p-7 sm:p-8 flex flex-col justify-between gap-5 md:min-h-[300px]">
                     <div>
-                      <span className="w-10 h-10 rounded-full bg-gold/10 grid place-items-center text-gold mb-4 group-hover:bg-gold group-hover:text-charcoal transition-all">
+                      <span className="w-10 h-10 rounded-full bg-[#FFD700]/10 grid place-items-center text-[#FFD700] mb-4 group-hover:bg-[#FFD700] group-hover:text-[#333333] transition-all">
                         <venue.Icon className="w-5 h-5 stroke-[1.6]" />
                       </span>
-                      <h3 className="font-serif text-3xl text-navy mb-3 leading-tight">
+                      <h3 className="font-serif text-3xl text-[#2E7D32] mb-3 leading-tight">
                         {venue.name}
                       </h3>
-                      <p className="text-charcoal/70 text-[14.5px] leading-[1.85]">
+                      <p className="text-[#333333]/70 text-[14.5px] leading-[1.85]">
                         {venue.caption}
                       </p>
                     </div>
                     <Link
                       to={ROUTES.contact}
-                      className="text-[11px] tracking-[0.25em] uppercase font-bold text-navy hover:text-gold self-start"
+                       className="text-[11px] tracking-[0.25em] uppercase font-bold text-[#2E7D32] hover:text-[#FFD700] self-start"
                     >
                       Ask About Dining →
                     </Link>

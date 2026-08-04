@@ -42,16 +42,16 @@ export default function StatsNewsletterSection() {
               className="relative text-center px-4 py-8 rounded-sm bg-white border border-navy-100 hover:border-navy-300 hover:shadow-[0_20px_45px_-20px_rgba(46,125,50,0.35)] transition-all duration-500 group"
               style={{ transitionDelay: `${i * 60}ms` }}
             >
-              <span className="mx-auto mb-4 w-12 h-12 rounded-full bg-gold/10 grid place-items-center text-gold group-hover:bg-gold group-hover:text-charcoal transition-all duration-300">
+              <span className="mx-auto mb-4 w-12 h-12 rounded-full bg-[#FFD700]/10 grid place-items-center text-[#FFD700] group-hover:bg-[#FFD700] group-hover:text-[#333333] transition-all duration-300">
                 <Icon className="w-5 h-5 stroke-[1.6]" />
               </span>
-              <p className="font-serif text-5xl text-navy leading-none mb-2">
+               <p className="font-serif text-5xl text-[#2E7D32] leading-none mb-2">
                 {value}
               </p>
-              <p className="text-[11px] tracking-[0.22em] uppercase text-navy font-bold mb-1">
+               <p className="text-[11px] tracking-[0.22em] uppercase text-[#2E7D32] font-bold mb-1">
                 {label}
               </p>
-              <p className="text-xs text-charcoal/55">{caption}</p>
+               <p className="text-xs text-[#333333]/55">{caption}</p>
             </div>
           ))}
         </div>
@@ -99,8 +99,8 @@ export default function StatsNewsletterSection() {
 
             <div className="w-full lg:max-w-lg lg:justify-self-end">
               {submitted ? (
-                <div className="flex items-center gap-4 rounded-md bg-white/8 ring-1 ring-gold/30 px-6 py-6 backdrop-blur-md">
-                  <span className="shrink-0 w-12 h-12 rounded-full bg-gold/15 ring-1 ring-gold/40 grid place-items-center text-gold">
+                <div className="flex items-center gap-4 rounded-md bg-white/8 ring-1 ring-[#FFD700]/30 px-6 py-6 backdrop-blur-md">
+                  <span className="shrink-0 w-12 h-12 rounded-full bg-[#FFD700]/15 ring-1 ring-[#FFD700]/40 grid place-items-center text-[#FFD700]">
                     <Check className="w-6 h-6" strokeWidth={2.4} />
                   </span>
                   <div>
@@ -130,8 +130,8 @@ export default function StatsNewsletterSection() {
                       <input
                         id="nl-email"
                         type="email"
-                        placeholder="info@treeshed.co.zw"
-                        className="w-full rounded-full bg-white border-0 ring-1 ring-navy-100 focus:ring-2 focus:ring-gold outline-none transition-all pl-14 pr-5 py-4 text-sm text-navy placeholder:text-navy-500 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.35)]"
+                         placeholder="info@treeshed.co.zw"
+                        className="w-full rounded-full bg-white border-0 ring-1 ring-navy-100 focus:ring-2 focus:ring-[#FFD700] outline-none transition-all pl-14 pr-5 py-4 text-sm text-[#2E7D32] placeholder:text-navy-500 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.35)]"
                         required
                       />
                     </div>
